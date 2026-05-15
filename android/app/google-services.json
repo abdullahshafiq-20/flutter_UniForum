@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "871710880774",
+    "project_id": "uniforum-b529f",
+    "storage_bucket": "uniforum-b529f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871710880774:android:6342c8ecdced9c87f37f87",
+        "android_client_info": {
+          "package_name": "com.example.flutter_uniforum"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBT1sYPZ-7oLYhBlzBkGV7Zi8NSBoDr2s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
