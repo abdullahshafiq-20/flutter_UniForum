@@ -53,10 +53,10 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBBT1sYPZ-7oLYhBlzBkGV7Zi8NSBoDr2s',
-    appId: '1:871710880774:android:6342c8ecdced9c87f37f87',
-    messagingSenderId: '871710880774',
-    projectId: 'uniforum-b529f',
-    storageBucket: 'uniforum-b529f.firebasestorage.app',
+    apiKey: '',
+    appId: '',
+    messagingSenderId: '',
+    projectId: '',
+    storageBucket: '',
   );
 }
