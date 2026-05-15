@@ -13,12 +13,12 @@ A **modular Flutter forum application** built with the **BLoC pattern** and **Fi
 ## 📸 Demo Screenshots
 
 <!-- Add your screenshots below. Recommended: 3–4 screenshots side-by-side. -->
+| <img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/a92167f0-efa1-4834-a5be-382e9b7e421c" />
+ | <img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/c2b4717e-af3f-4b0b-a083-1bf650e45356" />
+ | <img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/6df12092-b1a5-4dbc-952a-b56d77cc1ad0" />
+ | <img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/65be6a15-29e7-4937-95ec-9a12ee848f4f" />
+ |
 
-| Login | Sign Up | Forum List | Topic Detail |
-|:---:|:---:|:---:|:---:|
-| ![Login](screenshots/login.png) | ![Sign Up](screenshots/signup.png) | ![Forum List](screenshots/forum_list.png) | ![Topic Detail](screenshots/topic_detail.png) |
-
-> **To add screenshots:** Create a `screenshots/` folder in the project root and place your images there.
 
 ---
 
